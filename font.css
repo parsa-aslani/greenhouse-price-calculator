@@ -1,0 +1,24 @@
+@font-face {
+    font-family: "iranyekan";
+    font-weight: 400;
+    font-style: normal;
+    src: url(/fonts/IRANYekanWebRegular.woff);
+  }
+  @font-face {
+    font-family: "iranyekan";
+    font-weight: 700;
+    font-style: normal;
+    src: url(/fonts/IRANYekanWebBold.woff);
+  }
+  @font-face {
+    font-family: "sonati";
+    font-weight: 400;
+    font-style: normal;
+    src: url(/fonts/IranNastaliq.woff);
+  }
+  
+  body,
+  button,
+  input {
+    font-family: "iranyekan";
+  }

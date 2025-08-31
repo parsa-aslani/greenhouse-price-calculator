@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/font.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="head-site">
+      <img
+        src="/images/wp9352504-hd-spring-garden-wallpapers.jpg"
+        alt="spring-garden"
+        class="head-img"
+      />
+      <div class="head-text-box">
+        <h1 class="head-text">سفارش گلخانه</h1>
+        <p class="head-description">
+          سفارش انواع گلخانه چوبی و فلزی و پلاستیکی در رنگ ها و شکل های متفاوت
+          با قیمت مناسب
+        </p>
+      </div>
+    </div>
+    <div class="site-body">
+      <div class="site-element">
+        <div class="checkbox-lists">
+          <h3 class="checkbox-list-heading">امکانات گلخانه (انتخابی)</h3>
+          <div class="checkbox-list">
+            <input type="checkbox" class="checkbox-input" id="checkbox-list1" />
+            <label for="checkbox-list1" class="checkbox-label"
+              >گرمایش گلخانه</label
+            >
+          </div>
+          <div class="checkbox-list">
+            <input type="checkbox" class="checkbox-input" id="checkbox-list2" />
+            <label for="checkbox-list2" class="checkbox-label"
+              >سیستم ابیاری گلخانه</label
+            >
+          </div>
+          <div class="checkbox-list">
+            <input type="checkbox" class="checkbox-input" id="checkbox-list3" />
+            <label for="checkbox-list3" class="checkbox-label"
+              >تهویه هوا گلخانه</label
+            >
+          </div>
+        </div>
+        <div class="greenhouse-gender">
+          <h3 class="greenhouse-gender-heading">جنس گلخانه</h3>
+          <div class="radio-box">
+            <input type="radio" name="radio" id="radio1" class="gender-input" value="ch" checked/>
+            <label for="radio1" class="gender-label">چوبی</label>
+          </div>
+          <div class="radio-box">
+            <input type="radio" name="radio" id="radio2" class="gender-input" value="p"/>
+            <label for="radio2" class="gender-label">پلاستیکی</label>
+          </div>
+          <div class="radio-box">
+            <input type="radio" name="radio" id="radio3" class="gender-input" value="i"/>
+            <label for="radio3" class="gender-label">اهنی</label>
+          </div>
+        </div>
+        <div class="greenhouse-size-box">
+          <h3 class="greenhouse-size-heading">متراج گلخانه (متر)</h3>
+          <p class="size-heading">طول گلخانه</p>
+          <input
+            type="text"
+            class="greenhouse-length greenhouse-size"
+            id="greenhouse-length"
+            placeholder="طول گلخانه را وارد کنید ..."
+            max="1000"
+          />
+          <p class="size-heading">عرض گلخانه</p>
+          <input
+            type="text"
+            class="greenhouse-wedth greenhouse-size"
+            id="greenhouse-wedth"
+            placeholder="عرض گلخانه را وارد کنید ..."
+            max="1000"
+          />
+          <p class="size-heading">ارتفاع گلخانه</p>
+          <input
+            type="text"
+            class="greenhouse-height greenhouse-size"
+            id="greenhouse-height"
+            placeholder="ارتفاع گلخانه را وارد کنید ..."
+          />
+        </div>
+      </div>
+      <div class="count">
+        <div class="count-box">
+          <div class="count-btn-box">
+            <button class="btn" id="btn">حساب کردن</button>
+            <p class="count-text-box" id="count-box">0 تومان</p>
+          </div>
+          <p class="all-meter" id="meter">متراژ کل : 0 متر</p>
+          <p id="hot">هزینه گرمایش : 0 تومان</p>
+          <p id="ventilation">هزینه تهویه : 0 تومان</p>
+          <p id="lrrigation">هزینه ابیاری : 0 تومان</p>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="/mine.js"></script>
+</html>
